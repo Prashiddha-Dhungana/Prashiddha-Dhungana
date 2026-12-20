@@ -4,10 +4,10 @@ I'm an actuarial analyst with nearly three years in life insurance in Nepal. I l
 
 From September 2027 I'd like to bring this to a UK life, reinsurance or capital team.
 
-[![Website](https://img.shields.io/badge/Website-ffcb47?style=for-the-badge)](https://prashiddha-dhungana.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ffcb47?style=for-the-badge)](https://www.linkedin.com/in/prashiddha-dhungana-496554232)
-[![Email](https://img.shields.io/badge/Email-ffcb47?style=for-the-badge)](mailto:prashiddha.d26@gmail.com)
-[![Sathmero](https://img.shields.io/badge/Sathmero-ffcb47?style=for-the-badge)](https://sathmero.com)
+[![Website](https://img.shields.io/badge/Website-0a5a52?style=for-the-badge)](https://prashiddha-dhungana.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a5a52?style=for-the-badge)](https://www.linkedin.com/in/prashiddha-dhungana-496554232)
+[![Email](https://img.shields.io/badge/Email-0a5a52?style=for-the-badge)](mailto:prashiddha.d26@gmail.com)
+[![Sathmero](https://img.shields.io/badge/Sathmero-0a5a52?style=for-the-badge)](https://sathmero.com)
 
 ## What I've done
 
@@ -22,9 +22,9 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 | Area | Skills and tools |
 |:--|:--|
 | **Actuarial** | Statutory valuation, risk-based capital and solvency, product pricing and design, stress testing, reinsurance |
-| **Programming** | ![Python](https://img.shields.io/badge/Python-a9d2f3?style=flat-square&logo=python&logoColor=black) ![R](https://img.shields.io/badge/R-a9d2f3?style=flat-square&logo=r&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-a9d2f3?style=flat-square) ![VBA](https://img.shields.io/badge/VBA-a9d2f3?style=flat-square) ![C](https://img.shields.io/badge/C-a9d2f3?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C%2B%2B-a9d2f3?style=flat-square&logo=cplusplus&logoColor=black) |
-| **Data and modelling** | ![pandas](https://img.shields.io/badge/pandas-a9d2f3?style=flat-square&logo=pandas&logoColor=black) ![NumPy](https://img.shields.io/badge/NumPy-a9d2f3?style=flat-square&logo=numpy&logoColor=black) ![SciPy](https://img.shields.io/badge/SciPy-a9d2f3?style=flat-square&logo=scipy&logoColor=black) ![Matplotlib](https://img.shields.io/badge/Matplotlib-a9d2f3?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-a9d2f3?style=flat-square&logo=scikitlearn&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-a9d2f3?style=flat-square&logo=tensorflow&logoColor=black) |
-| **Reporting** | ![Excel](https://img.shields.io/badge/Excel-a9d2f3?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-a9d2f3?style=flat-square) ![PowerPoint](https://img.shields.io/badge/PowerPoint-a9d2f3?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-a9d2f3?style=flat-square) |
+| **Programming** | ![Python](https://img.shields.io/badge/Python-e6f0ee?style=flat-square&logo=python&logoColor=0a5a52) ![R](https://img.shields.io/badge/R-e6f0ee?style=flat-square&logo=r&logoColor=0a5a52) ![SQL](https://img.shields.io/badge/SQL-e6f0ee?style=flat-square) ![VBA](https://img.shields.io/badge/VBA-e6f0ee?style=flat-square) ![C](https://img.shields.io/badge/C-e6f0ee?style=flat-square&logo=c&logoColor=0a5a52) ![C++](https://img.shields.io/badge/C%2B%2B-e6f0ee?style=flat-square&logo=cplusplus&logoColor=0a5a52) |
+| **Data and modelling** | ![pandas](https://img.shields.io/badge/pandas-e6f0ee?style=flat-square&logo=pandas&logoColor=0a5a52) ![NumPy](https://img.shields.io/badge/NumPy-e6f0ee?style=flat-square&logo=numpy&logoColor=0a5a52) ![SciPy](https://img.shields.io/badge/SciPy-e6f0ee?style=flat-square&logo=scipy&logoColor=0a5a52) ![Matplotlib](https://img.shields.io/badge/Matplotlib-e6f0ee?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-e6f0ee?style=flat-square&logo=scikitlearn&logoColor=0a5a52) ![TensorFlow](https://img.shields.io/badge/TensorFlow-e6f0ee?style=flat-square&logo=tensorflow&logoColor=0a5a52) |
+| **Reporting** | ![Excel](https://img.shields.io/badge/Excel-e6f0ee?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-e6f0ee?style=flat-square) ![PowerPoint](https://img.shields.io/badge/PowerPoint-e6f0ee?style=flat-square) ![Canva](https://img.shields.io/badge/Canva-e6f0ee?style=flat-square) |
 
 ## IFoA exams
 
