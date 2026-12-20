@@ -17,7 +17,15 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 - **December 2025:** Attended the IFoA India Conference in New Delhi
 - **November 2025:** Attended Actuarial Excellence: Risk and Liability Valuation, with BIMTECH and BFIN
 
-[See all my news](https://prashiddha-dhungana.github.io/#news)
+<details>
+<summary>See more</summary>
+
+- **September 2025:** Co-founded Sathmero, a digital donation platform
+- **December 2024:** Led a team of 5 in the Actuarial Society of Nepal case study competition, presenting to a panel of IFoA Fellows
+- **December 2024:** Completed Module 1 of the Inclusive Insurance Certification, with the Insurance Institute of Nepal and UNDP
+- **July 2024:** Volunteered as a mentor with the Actuarial Society of Nepal
+
+</details>
 
 ## What I've done
 
@@ -26,6 +34,20 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 - **Launched a group endowment product** that lets customers increase their cover during the policy term, a feature not offered in Nepal before.
 - **Turned a day of calculations into an hour** with a return comparison model I built as an intern, which the marketing team then used.
 - **Co-founded [Sathmero](https://sathmero.com)**, a donation platform that helped raise about £75,000 for 157 people in six months, with every donation tracked.
+
+<details>
+<summary>See more</summary>
+
+- **Valuation:** led two full statutory valuation cycles from the company side while Nepal moved to risk-based capital rules, working with more than 20 colleagues and 12 external advisers.
+- **Solvency:** valued bonds, fixed deposits and loans, ran interest rate, market and credit stresses, and built scenarios for management.
+- **Products:** designed and led the development of three further products for low-income and underserved customers.
+- **Reinsurance:** analysed past treaty terms to help set up new ones, and checked reinsurance data before it went into the valuation.
+- **Reporting:** prepared monthly and quarterly CEO reports, more than 10 board presentations, and documents for more than 8 projects with the regulator.
+- **Research:** as an intern, studied 32 insurers with colleagues. The findings shaped a new product launch.
+
+</details>
+
+**[Read the full story on my website](https://prashiddha-dhungana.github.io)**
 
 ## What I work with
 
