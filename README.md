@@ -10,9 +10,9 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 
 
 ## News
-
+- **November 2026:** Attended the GIRO Conference in Edinburgh, Actuarial Careers Showcase.
 - **October 2026:** Attended the IFoA Scottish Conference in Edinburgh, on bulk annuities, AI in actuarial work and retirement outcomes
-- **September 2026:** Elected Class Representative by my MSc cohort of 46 at Heriot-Watt
+- **September 2026:** Elected Class Representative for Actuarial Management Course 2026
 - **January 2026:** Completed an Advanced Certificate in Python Programming for Actuarial Science
 - **December 2025:** Attended the IFoA India Conference in New Delhi
 - **November 2025:** Attended Actuarial Excellence: Risk and Liability Valuation, with BIMTECH and BFIN
