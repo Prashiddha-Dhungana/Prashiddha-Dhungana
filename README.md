@@ -9,6 +9,16 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 [![Email](https://img.shields.io/badge/Email-0a5a52?style=for-the-badge)](mailto:prashiddha.d26@gmail.com)
 [![Sathmero](https://img.shields.io/badge/Sathmero-0a5a52?style=for-the-badge)](https://sathmero.com)
 
+## News
+
+- **October 2026:** Attended the IFoA Scottish Conference in Edinburgh, on bulk annuities, AI in actuarial work and retirement outcomes
+- **September 2026:** Elected Class Representative by my MSc cohort of 46 at Heriot-Watt
+- **January 2026:** Completed an Advanced Certificate in Python Programming for Actuarial Science
+- **December 2025:** Attended the IFoA India Conference in New Delhi
+- **November 2025:** Attended Actuarial Excellence: Risk and Liability Valuation, with BIMTECH and BFIN
+
+[See all my news](https://prashiddha-dhungana.github.io/#news)
+
 ## What I've done
 
 - **Made the annual valuation about three times faster.** I redesigned the process, automated the repetitive steps and agreed clear handovers with each team.
@@ -34,7 +44,7 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 
 ## Right now
 
-- Representing my MSc cohort of 46 as their elected Class Representative
+- Representing my MSc classmates as their Class Representative
 - Reading about Solvency UK, the matching adjustment and how the UK bulk annuity market works
 - Interested in how AI can be used safely in actuarial work, where the actuary still owns the answer
 
