@@ -7,7 +7,7 @@ From September 2027 I'd like to bring this to a UK life, reinsurance or capital 
 [![Website](https://img.shields.io/badge/Website-0a5a52?style=for-the-badge)](https://prashiddha-dhungana.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a5a52?style=for-the-badge)](https://www.linkedin.com/in/prashiddha-dhungana-496554232)
 [![Email](https://img.shields.io/badge/Email-0a5a52?style=for-the-badge)](mailto:prashiddha.d26@gmail.com)
-[![Sathmero](https://img.shields.io/badge/Sathmero-0a5a52?style=for-the-badge)](https://sathmero.com)
+
 
 ## News
 
