@@ -4,12 +4,10 @@ I'm an actuarial analyst with nearly three years in life insurance in Nepal. I l
 
 From September 2027 I'd like to bring this to a UK life, reinsurance or capital team.
 
+[![Website](https://img.shields.io/badge/Website-ffcb47?style=for-the-badge)](https://prashiddha-dhungana.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ffcb47?style=for-the-badge)](https://www.linkedin.com/in/prashiddha-dhungana-496554232)
 [![Email](https://img.shields.io/badge/Email-ffcb47?style=for-the-badge)](mailto:prashiddha.d26@gmail.com)
 [![Sathmero](https://img.shields.io/badge/Sathmero-ffcb47?style=for-the-badge)](https://sathmero.com)
-<!-- When your website is online, put this line above this comment:
-[![Website](https://img.shields.io/badge/Website-ffcb47?style=for-the-badge)](https://prashiddha-dhungana.github.io)
--->
 
 ## What I've done
 
